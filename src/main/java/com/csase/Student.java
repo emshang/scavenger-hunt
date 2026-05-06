@@ -22,7 +22,7 @@ public class Student {
      * Gets the student's choice and runs it until the student exits
      */
     public void getChoice() {
-        int option = -1;
+        int option = 0;
 
         while (option != 3) {
             System.out.println("Welcome to Study Planner!");
